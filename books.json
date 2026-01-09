@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Python Basics",
+        "author": "John Doe",
+        "section": "Programming"
+    },
+    {
+        "title": "Deep Learning",
+        "author": "Jane Smith",
+        "section": "AI"
+    },
+    {
+        "title": "World History",
+        "author": "Albert Brown",
+        "section": "History"
+    },
+    {
+        "title": "Cooking 101",
+        "author": "Mary Johnson",
+        "section": "Cooking"
+    },
+    {
+        "title": "Astronomy Today",
+        "author": "Carl Sagan",
+        "section": "Science"
+    },
+    {
+        "title": "seven habits",
+        "author": "ali",
+        "section": "motivation"
+    }
+]
